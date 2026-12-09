@@ -1,12 +1,12 @@
 [
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.er_erer.twa",
-      "sha256_cert_fingerprints": [
-        "60:17:FD:FA:74:FE:3D:63:E8:30:93:9E:88:CF:63:36:EC:31:28:A3:DB:3B:72:A6:A9:0F:AD:0E:6F:B3:FD:0B"
-      ]
-    }
-  }
+{
+"relation": ["delegate_permission/common.handle_all_urls"],
+"target": {
+"namespace": "android_app",
+"package_name": "io.github.er_erer.twa",
+"sha256_cert_fingerprints": [
+"26:33:6B:4C:FD:F7:89:53:DF:AD:32:55:A7:59:A1:A0:AC:AB:47:49:62:24:72:59:19:B5:B2:D1:F9:16:67:B1"
+]
+}
+}
 ]
